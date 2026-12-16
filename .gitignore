@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Java build output
+backend/target/
+
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+
+# IDE and editor files
+.vscode/
+.idea/
+*.iml
+
+# Runtime and generated files
+virtual-printer/spool/*.txt
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

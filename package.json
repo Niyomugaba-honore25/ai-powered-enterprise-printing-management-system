@@ -1,0 +1,12 @@
+{
+  "name": "enterprise-print-audit-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Enterprise Print Tracking and Auditing System",
+  "scripts": {
+    "dev": "powershell -ExecutionPolicy Bypass -File ./dev.ps1",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "build:backend": "powershell -NoProfile -Command \"$env:JAVA_HOME='C:\\Program Files\\Java\\jdk-27.0.1.0.3'; Set-Location backend; .\\mvnw.cmd package -DskipTests\""
+  }
+}

@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-200;
+  }
+
+  .dark input,
+  .dark select,
+  .dark textarea {
+    @apply bg-slate-800 border-slate-700 text-slate-100 placeholder-slate-400;
+  }
+
+  .dark table thead {
+    @apply text-slate-400 border-slate-800;
+  }
+
+  .dark table tbody {
+    @apply divide-slate-800;
+  }
+
+  .dark .text-slate-900 {
+    color: #f1f5f9;
+  }
+
+  .dark .text-slate-800 {
+    color: #e2e8f0;
+  }
+
+  .dark .text-slate-700 {
+    color: #cbd5e1;
+  }
+
+  .dark .text-slate-600 {
+    color: #94a3b8;
+  }
+
+  .dark .text-slate-500 {
+    color: #94a3b8;
+  }
+
+  .dark .border-slate-200,
+  .dark .border-slate-100 {
+    border-color: #1e293b;
+  }
+
+  .dark .bg-slate-50 {
+    background-color: #0f172a;
+  }
+
+  .dark .bg-slate-100 {
+    background-color: #1e293b;
+  }
+}
+
+@layer utilities {
+  .card {
+    @apply bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/80 dark:border-slate-800 shadow-sm transition-colors duration-200;
+  }
+}
